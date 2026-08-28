@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MINISO India Redesigned Homepage | High-Fidelity Prototype</title>
+  <meta name="description" content="Explore the new high-fidelity redesign of MINISO India. Discover cute plush toys, premium cosmetics, pastel stationery, minimal home decor, and exclusive collaborations.">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- --- PROMO BAR --- -->
+  <div class="promo-bar">
+    <div class="promo-socials">
+      <a href="#" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.61L17 8h-3V6.26c0-.82.16-1.24 1.15-1.24H17V2h-3c-2.9 0-4 1.63-4 3.74V8z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      </a>
+      <a href="#" aria-label="X (Twitter)">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+    </div>
+    <div class="promo-text">Free Shipping on Orders Over ₹1000!</div>
+    <div style="width: 80px;"></div> <!-- Spacer to balance social icons alignment -->
+  </div>
+
+  <!-- --- HEADER NAVIGATION --- -->
+  <header class="header-wrapper">
+    <div class="header-container">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="logo" aria-label="MINISO Homepage">
+        <svg width="60" height="60" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M38 25 C38 10, 62 10, 62 25" stroke="#E60012" stroke-width="6" stroke-linecap="round" fill="none"/>
+          <rect x="15" y="24" width="70" height="70" rx="10" fill="#E60012"/>
+          <text x="50" y="56" fill="white" font-family="'Outfit', 'Inter', sans-serif" font-weight="800" font-size="20" text-anchor="middle" letter-spacing="0.5">mini</text>
+          <text x="50" y="78" fill="white" font-family="'Outfit', 'Inter', sans-serif" font-weight="800" font-size="20" text-anchor="middle" letter-spacing="0.5">so</text>
+        </svg>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-container">
+        <span class="search-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </span>
+        <input type="text" class="search-input" placeholder="Search products..." aria-label="Search products">
+      </div>
+
+      <!-- Action Utilities -->
+      <div class="header-actions">
+        <a href="#" class="action-btn" aria-label="User Account">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </a>
+        <a href="#" class="action-btn" aria-label="Shopping Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+          <span class="cart-badge" id="cartBadge">3</span>
+        </a>
+        <button class="action-btn hamburger-btn" id="hamburgerBtn" aria-label="Open Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- --- HERO SECTION WITH SLIDER --- -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="slider-container">
+        
+        <!-- Slide 1 (Harry Potter) -->
+        <div class="slide active">
+          <div class="slide-image-wrapper">
+            <img src="images/miniso_harry_potter_banner.jpg" alt="Harry Potter x Miniso Collaboration">
+          </div>
+          <div class="slide-content">
+            <span class="slide-tag">Limited Edition</span>
+            <h2>Harry Potter <br>× Miniso</h2>
+            <p>A magical collaboration has arrived. Shop exclusive wizarding world collectibles, accessories, and ultra-soft plushies.</p>
+            <a href="#" class="btn-primary add-to-cart-trigger">
+              Shop the Collection
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 2 (Plush Toys) -->
+        <div class="slide">
+          <div class="slide-image-wrapper">
+            <img src="images/miniso_plush_toys.jpg" alt="Kawaii Plushies Collection">
+          </div>
+          <div class="slide-content">
+            <span class="slide-tag">Kawaii Drops</span>
+            <h2>Ultra-Soft <br>Plush Buddies</h2>
+            <p>Bring home the cutest, huggable companion! Crafted from premium down-cotton materials for maximum coziness.</p>
+            <a href="#" class="btn-primary add-to-cart-trigger">
+              Explore Plushies
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Slide 3 (Home Decor) -->
+        <div class="slide">
+          <div class="slide-image-wrapper">
+            <img src="images/miniso_home_decor.jpg" alt="Minimalist Home Decor Essentials">
+          </div>
+          <div class="slide-content">
+            <span class="slide-tag">Desk Aesthetics</span>
+            <h2>Elevate Your <br>Daily Space</h2>
+            <p>Explore sleek wooden desk clocks, succulent pots, and scented candles to create a cozy and inspiring work corner.</p>
+            <a href="#" class="btn-primary add-to-cart-trigger">
+              Shop Home Decor
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Arrows -->
+        <button class="slider-arrow prev" id="prevSlide" aria-label="Previous Slide">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="slider-arrow next" id="nextSlide" aria-label="Next Slide">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <!-- Dots -->
+        <div class="slider-dots">
+          <span class="dot active" aria-label="Go to slide 1"></span>
+          <span class="dot" aria-label="Go to slide 2"></span>
+          <span class="dot" aria-label="Go to slide 3"></span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- EXPLORE MINISO SECTION --- -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Explore Miniso</h2>
+      <div class="explore-grid">
+        
+        <!-- Plush Toys -->
+        <div class="category-card">
+          <img src="images/miniso_plush_toys.jpg" alt="Plush Toys Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Plush Toys</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Makeup & Beauty -->
+        <div class="category-card">
+          <img src="images/miniso_makeup_flatlay.jpg" alt="Makeup and Cosmetics Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Makeup & Beauty</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stationery -->
+        <div class="category-card">
+          <img src="images/miniso_stationery.jpg" alt="Stationery Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Stationery</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Home Decor -->
+        <div class="category-card">
+          <img src="images/miniso_home_decor.jpg" alt="Home Decor Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Home Decor</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Skincare -->
+        <div class="category-card">
+          <img src="images/miniso_skincare.jpg" alt="Skincare Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Skincare</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Accessories -->
+        <div class="category-card">
+          <img src="images/miniso_accessories.jpg" alt="Accessories Category">
+          <div class="category-overlay">
+            <h3 class="category-title">Accessories</h3>
+            <a href="#" class="category-link">
+              Explore Now
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- SPOTLIGHT VIDEO SECTION --- -->
+  <section class="section-padding spotlight-section">
+    <div class="container">
+      <h2 class="section-title">In the Spotlight</h2>
+      <div class="spotlight-wrapper">
+        <div class="video-container">
+          <div class="video-placeholder" id="playSpotlight">
+            <img src="images/miniso_harry_potter_banner.jpg" alt="Miniso spotlight banner promo photo">
+            <div class="video-overlay">
+              <button class="play-btn" aria-label="Play video">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              </button>
+              <h3 class="video-title">Inside the Magical Collaboration</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Modal Overlay -->
+  <div class="video-modal" id="videoModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        Close
+      </button>
+      <iframe id="ytPlayer" src="" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <!-- --- TESTIMONIALS SECTION --- -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Loved by the Community</h2>
+      <div class="testimonials-grid">
+        
+        <!-- Review 1 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-text">"Super soft and cute! My kids absolutely adore the Harry Potter plush toys collection. The quality is amazing."</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">AR</div>
+            <div class="user-info">
+              <h4>Anjali R.</h4>
+              <p>Verified Buyer • Plushies</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-text">"The makeup brushes are incredibly soft, and the eyeshadow flat-lays have such vibrant colors. Incredible value."</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">PS</div>
+            <div class="user-info">
+              <h4>Priya S.</h4>
+              <p>Verified Buyer • Makeup & Beauty</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-text">"High-quality bound notebooks. The paper thickness is perfect for fountain pens and doesn't bleed. Very aesthetic."</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">RM</div>
+            <div class="user-info">
+              <h4>Rohan M.</h4>
+              <p>Verified Buyer • Stationery</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="testimonial-card">
+          <div>
+            <div class="stars">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <p class="testimonial-text">"The minimalist table clock works silently and matches my wooden desk setup perfectly. Simply beautiful!"</p>
+          </div>
+          <div class="testimonial-user">
+            <div class="user-avatar">KP</div>
+            <div class="user-info">
+              <h4>Kirti P.</h4>
+              <p>Verified Buyer • Home Decor</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- NEWSLETTER BLOCK --- -->
+  <section class="section-padding newsletter-section">
+    <div class="container">
+      <div class="newsletter-banner">
+        <div class="newsletter-content">
+          <h2>Join the Miniso Club</h2>
+          <p>Subscribe to get updates on new drops, exclusive collaborations, and ₹200 off your first order!</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" id="newsletterInput" placeholder="Enter your email address" aria-label="Email Address" required>
+            <button type="submit" class="btn-dark">Subscribe Now</button>
+          </form>
+          <div class="newsletter-feedback" id="newsletterFeedback"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- JOURNAL SECTION --- -->
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">The Miniso Lifestyle</h2>
+      <div class="journal-grid">
+        
+        <!-- Post 1 -->
+        <div class="journal-card">
+          <div class="journal-image">
+            <img src="images/miniso_home_decor.jpg" alt="Desk setup essentials blog post thumbnail">
+          </div>
+          <div class="journal-content">
+            <div class="journal-meta">
+              <span class="journal-tag">Home Decor</span>
+              <span class="journal-date">August 24, 2026</span>
+            </div>
+            <h3 class="journal-title">5 Cozy Desk Setup Essentials for Work & Study</h3>
+            <p class="journal-excerpt">Transform your workspace into a cozy productivity hub with these minimal clocks, small plants, and organize tips.</p>
+            <a href="#" class="journal-link">
+              Read Article
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="journal-card">
+          <div class="journal-image">
+            <img src="images/miniso_makeup_flatlay.jpg" alt="Makeup routine flatlay blog post thumbnail">
+          </div>
+          <div class="journal-content">
+            <div class="journal-meta">
+              <span class="journal-tag">Makeup & Beauty</span>
+              <span class="journal-date">August 18, 2026</span>
+            </div>
+            <h3 class="journal-title">Our Ultimate 5-Minute Makeup Routine</h3>
+            <p class="journal-excerpt">Get a fresh, radiant look using our signature palettes and cosmetics. Quick, simple steps for busy mornings.</p>
+            <a href="#" class="journal-link">
+              Read Article
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="journal-card">
+          <div class="journal-image">
+            <img src="images/miniso_harry_potter_banner.jpg" alt="Harry Potter Miniso collection blog post thumbnail">
+          </div>
+          <div class="journal-content">
+            <div class="journal-meta">
+              <span class="journal-tag">Special Drop</span>
+              <span class="journal-date">July 30, 2026</span>
+            </div>
+            <h3 class="journal-title">Inside the Harry Potter × Miniso Magical Collaboration</h3>
+            <p class="journal-excerpt">An inside look at our latest wizarding world drops. Check out exclusive plushies, magic wands, and school apparel.</p>
+            <a href="#" class="journal-link">
+              Read Article
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <!-- Column 1: Info and Socials -->
+        <div class="footer-brand">
+          <h3>MINISO India</h3>
+          <p>MINISO is a creative utility store offering high-quality household goods, cosmetics, and food at affordable prices. Our designs promote a simple, natural, and fashionable lifestyle.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.61L17 8h-3V6.26c0-.82.16-1.24 1.15-1.24H17V2h-3c-2.9 0-4 1.63-4 3.74V8z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="X (Twitter)">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Store Locator</a></li>
+            <li><a href="#">MINISO Franchise</a></li>
+            <li><a href="#">News & Press</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Customer Care -->
+        <div class="footer-col">
+          <h4>Customer Care</h4>
+          <ul class="footer-links">
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Legal & Policies -->
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul class="footer-links">
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Sitemap</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 MINISO India. All rights reserved.</p>
+        <div class="payment-badges">
+          <!-- Visa -->
+          <svg width="38" height="24" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="38" height="24" rx="3" fill="#1A1F71"/>
+            <path d="M15.42 16.48h2.08l1.3-8.08H16.7l-1.28 8.08zm8.6-8.08h-2.02c-.62 0-1.1.36-1.36.96l-3.84 9.12H18.9c.26-.72 1.26-3.48 1.26-3.48h2.56c.06.26.24 1.12.24 1.12l.14 1.22c.06.32.28.66.62.66h1.92l-1.62-9.6zm-2.08 4.74h-1.64c.26-.72.82-2.28.82-2.28s.16-.46.24-.7c.08.34.24.96.24.96l.34 2.02zm-12.82.96c0-1.74 2.4-1.9 2.4-2.7 0-.24-.26-.46-.74-.46-.64 0-1.24.18-1.74.4l-.24.12-.34-2.08c.56-.22 1.58-.46 2.66-.46 2.42 0 4.1 1.28 4.1 3.26 0 2.52-3.48 2.66-3.48 4.02 0 .42.4.78.96.78.58 0 1.28-.2 1.76-.46l.24-.12.36 2.14c-.64.28-1.64.52-2.78.52-2.58 0-4.22-1.36-4.22-3.56zm-4.72-5.7H4.42L3 12.3c.12-.42.92-2.52 1.72-4.72.1-.3.38-.52.7-.52h3.42L5.86 15.6l-1.46-7.94z" fill="white"/>
+          </svg>
+          <!-- Mastercard -->
+          <svg width="38" height="24" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="38" height="24" rx="3" fill="#222222"/>
+            <circle cx="15.5" cy="12" r="7.5" fill="#EB001B"/>
+            <circle cx="22.5" cy="12" r="7.5" fill="#F79E1B"/>
+            <path d="M19 8.16A7.47 7.47 0 0 0 17 12c0 1.5.44 2.89 1.2 4.06a7.47 7.47 0 0 0 3.6-7.82A7.46 7.46 0 0 0 19 8.16z" fill="#FF5F00"/>
+          </svg>
+          <!-- UPI Icon standard representation -->
+          <svg width="38" height="24" viewBox="0 0 38 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="38" height="24" rx="3" fill="#097939"/>
+            <text x="19" y="15" fill="white" font-family="'Outfit', sans-serif" font-weight="800" font-size="9" text-anchor="middle">UPI</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- COOKIE CONSENT MODAL --- -->
+  <div class="cookie-consent" id="cookieConsent">
+    <div class="cookie-text">
+      This website uses cookies, pixel tags, and local storage for performance, personalization, and marketing purposes. We use our own cookies and some from third parties. Only essential cookies are turned on by default. <a href="#">Cookie settings</a>
+    </div>
+    <div class="cookie-actions">
+      <button class="cookie-btn deny" id="denyCookies">Do not allow cookies</button>
+      <button class="cookie-btn allow" id="allowCookies">Allow all cookies</button>
+    </div>
+    <button class="cookie-close" id="closeCookie" aria-label="Close Cookie Banner">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+    </button>
+  </div>
+
+  <!-- --- MOBILE NAVIGATION OVERLAY MENU --- -->
+  <div class="overlay" id="overlay"></div>
+  <nav class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-header">
+      <h3>Menu</h3>
+      <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="mobile-menu-links">
+      <li><a href="#">New Drops</a></li>
+      <li><a href="#">Plush Toys</a></li>
+      <li><a href="#">Makeup & Beauty</a></li>
+      <li><a href="#">Stationery</a></li>
+      <li><a href="#">Home Decor</a></li>
+      <li><a href="#">Skincare</a></li>
+      <li><a href="#">Accessories</a></li>
+      <li><a href="#">Collaborations</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <p style="font-size: 0.85rem; color: var(--dark-light);">Follow Us</p>
+      <div class="mobile-nav-socials">
+        <a href="#" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="var(--dark)" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.61L17 8h-3V6.26c0-.82.16-1.24 1.15-1.24H17V2h-3c-2.9 0-4 1.63-4 3.74V8z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="var(--dark)" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+        </a>
+        <a href="#" aria-label="X (Twitter)">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="var(--dark)" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <script src="index.js"></script>
+</body>
+</html>

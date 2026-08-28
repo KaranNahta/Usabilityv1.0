@@ -1,0 +1,17 @@
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local server assets / builds
+node_modules/
+dist/
+.cache/
